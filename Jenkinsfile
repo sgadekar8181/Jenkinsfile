@@ -1,16 +1,20 @@
 pipeline {
     agent any
+    
     triggers {
         githubPush()
     }
+    
     stages {
         stage('Build') {
             steps {
                 echo 'Building...'
             }
-         stage('Build') {
+        }
+        
+        stage('Welcome') { // Renamed to keep stage names unique
             steps {
-                echo 'Helo from Sachin...'
+                echo 'Hello from Sachin...'
             }
         }
     }
