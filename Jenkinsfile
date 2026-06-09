@@ -8,6 +8,10 @@ pipeline {
             steps {
                 echo 'Building...'
             }
+         stage('Build') {
+            steps {
+                echo 'Helo from Sachin...'
+            }
         }
     }
 }
